@@ -1,0 +1,1 @@
+[Univers-Cité chrétienne](https://ucc.uckk.org/) · initiative encyclopédique indépendante · [Sources et état des preuves](https://github.com/Rejean-McCormick/Univers-Cite-Chretienne/wiki/Qualite-et-preuves) · wiki documentaire, distinct de la reconnaissance institutionnelle et du déploiement logiciel.
