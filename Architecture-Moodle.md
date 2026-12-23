@@ -1,5 +1,9 @@
 # Architecture Moodle
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **Complément du 23 décembre 2026.** Le hook de sortie local_uckk charge le script seulement pour les thèmes uckk, ucc et ucmath. Les pages login, maintenance, embedded, popup, print, secure, safebrowser et redirect restent exclues. [État vérifié du snapshot — 23 décembre 2026](Etat-du-snapshot-2026-12-23).
+
+
 ## Identité fonctionnelle et compatibilité
 
 Le système technique examiné est un plugin local Moodle, `local_uckk`. Le nom du dépôt est **Univers-Cite-Chretienne**, celui du projet **Univers-Cité chrétienne**, et l'espace d'identification canonique du curriculum est `UCC`. Ces trois niveaux ne sont pas interchangeables.

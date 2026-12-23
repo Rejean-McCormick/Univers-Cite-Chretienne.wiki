@@ -1,3 +1,6 @@
+<!-- koa-wiki-source-review-20261223:navigation -->
+- [État vérifié du snapshot — 23 décembre 2026](Etat-du-snapshot-2026-12-23)
+
 ## Univers-Cité chrétienne
 - [Accueil](https://github.com/Rejean-McCormick/Univers-Cite-Chretienne/wiki/Home)
 - [Vision et périmètre](https://github.com/Rejean-McCormick/Univers-Cite-Chretienne/wiki/Vision-et-perimetre)

@@ -1,5 +1,11 @@
 # Univers-Cité chrétienne
 
+<!-- koa-wiki-source-review-20261223:begin -->
+> **État vérifié du snapshot — 23 décembre 2026.** Le code du 21 décembre sépare le lien institutionnel Moodle de l’entrée Wormhole locale, sans modifier la mission encyclopédique.
+>
+> **Version/périmètre : ** UCC / local_uckk ; encyclopédie relationnelle en construction. Lire [État vérifié du snapshot — 23 décembre 2026](Etat-du-snapshot-2026-12-23) pour les sources, les limites et les preuves datées.
+<!-- koa-wiki-source-review-20261223:end -->
+
 **UCC — une encyclopédie relationnelle de la pensée humaine, en construction.**
 
 L'Univers-Cité chrétienne relie les personnes qui produisent, transmettent et discutent le savoir aux œuvres, aux textes, aux concepts et aux contextes historiques. Le patrimoine chrétien, dont une importante composante catholique, est son premier corpus. Il ne constitue pas la frontière définitive des traditions ni des auteurs étudiés.

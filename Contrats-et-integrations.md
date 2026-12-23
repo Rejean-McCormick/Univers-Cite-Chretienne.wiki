@@ -1,5 +1,9 @@
 # Contrats et intégrations
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **Complément du 23 décembre 2026.** Le script sépare le repère Wormhole du lien d’accueil Boost, avec libellé accessible, nouvel onglet et noopener/noreferrer; le gabarit public garde une solution sans JavaScript. [État vérifié du snapshot — 23 décembre 2026](Etat-du-snapshot-2026-12-23).
+
+
 ## Identifiants stables
 
 | Objet | Identité canonique | Exemple |
